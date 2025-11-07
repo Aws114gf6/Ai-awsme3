@@ -585,6 +585,53 @@
     background: rgba(0, 0, 0, 0.5);
     z-index: 90;
   }
+
+  /* Code block responsive on mobile */
+  .code-block-container {
+    margin: 16px -10px;
+    border-radius: 12px;
+  }
+
+  .code-block-header {
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .code-header-left {
+    gap: 10px;
+  }
+
+  .code-dots {
+    gap: 6px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .code-language {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .copy-code-btn {
+    padding: 7px 14px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .code-block-container pre {
+    padding: 16px 12px !important;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Better scrolling for code on mobile */
+  .code-block-container pre::-webkit-scrollbar {
+    height: 6px;
+  }
 }
 
 /* Code Block Styling - Premium Design with Line Numbers */
