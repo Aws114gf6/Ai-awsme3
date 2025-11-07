@@ -128,7 +128,14 @@ function App() {
     return !inline && match ? (
       <div className="code-block-container">
         <div className="code-block-header">
-          <span className="code-language">{match[1].toUpperCase()}</span>
+          <div className="code-header-left">
+            <div className="code-dots">
+              <span className="dot dot-red"></span>
+              <span className="dot dot-yellow"></span>
+              <span className="dot dot-green"></span>
+            </div>
+            <span className="code-language">{match[1].toUpperCase()}</span>
+          </div>
           <button
             className="copy-code-btn"
             onClick={() => copyToClipboard(codeString, codeId)}
@@ -136,7 +143,7 @@ function App() {
             {copiedCode === codeId ? (
               <><Check size={16} /> تم النسخ</>
             ) : (
-              <><Copy size={16} /> نسخ الكود</>
+              <><Copy size={16} /> نسخ</>
             )}
           </button>
         </div>
@@ -144,6 +151,17 @@ function App() {
           style={vscDarkPlus}
           language={match[1]}
           PreTag="div"
+          showLineNumbers={true}
+          wrapLines={true}
+          lineNumberStyle={{
+            minWidth: '3em',
+            paddingRight: '1em',
+            paddingLeft: '0.5em',
+            color: '#6272a4',
+            borderRight: '2px solid #44475a',
+            marginRight: '1em',
+            userSelect: 'none'
+          }}
           {...props}
         >
           {codeString}
